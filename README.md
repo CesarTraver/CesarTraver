@@ -89,7 +89,7 @@ Developer who builds tools that solve real problems — and then ships them. I a
 
 **Highlights:** Full stack from DB to UI · CI and tests with GitHub Actions · Self-hosted on OVH (Debian + Docker + Caddy) · Query optimisation and data compression to fix a free-tier overrun · Daily card sync automated with n8n
 
-**Links:** [colorlessbox.net](https://www.colorlessbox.net/)
+**Links:** [colorlessbox.net](https://www.colorlessbox.net/) · [Showcase repo](https://github.com/CesarTraver/colorlessbox)
 
 </details>
 
@@ -176,9 +176,16 @@ Developer who builds tools that solve real problems — and then ships them. I a
 ### GitHub stats
 
 <div align="center">
-<img src="https://github-readme-stats-chi-five-29.vercel.app/api?username=CesarTraver&show_icons=true&hide_border=true&title_color=1d9e75&icon_color=97c459&text_color=8b949e&bg_color=0d1117&cache_seconds=3600" height="160" />
+<img src="https://github-readme-stats-chi-five-29.vercel.app/api?username=CesarTraver&show_icons=true&hide_border=true&hide=issues&custom_title=GitHub%20activity&title_color=1d9e75&icon_color=97c459&text_color=8b949e&ring_color=1d9e75&bg_color=0d1117&card_width=420&cache_seconds=3600" height="170" alt="GitHub activity" />
 &nbsp;&nbsp;
-<img src="https://github-readme-stats-chi-five-29.vercel.app/api/top-langs/?username=CesarTraver&layout=compact&hide_border=true&title_color=1d9e75&text_color=8b949e&bg_color=0d1117&cache_seconds=3600" height="160" />
+<img src="https://streak-stats.demolab.com?user=CesarTraver&hide_border=true&background=0d1117&ring=1d9e75&fire=97c459&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=1d9e75&sideLabels=8b949e&dates=8b949e&stroke=21262d&card_width=420&card_height=195" height="170" alt="Contribution streak" />
+
+<br><br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CesarTraver/CesarTraver/output/snake-dark.svg">
+  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/CesarTraver/CesarTraver/output/snake-light.svg" width="100%">
+</picture>
 </div>
 
 ---
