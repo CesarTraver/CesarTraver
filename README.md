@@ -126,12 +126,13 @@ Developer who builds tools that solve real problems — and then ships them. I a
 </details>
 
 <details>
-<summary><b>📊 Unity tools</b> — TelemetrySystem & Achievements, sold on the Asset Store</summary>
+<summary><b>📊 Unity tools</b> — Achievement, Telemetry & Bug Reporter systems for the Asset Store</summary>
 <br>
 
-> **TelemetrySystem:** privacy-aware analytics SDK with multi-backend support, GDPR consent management and offline queue. Drops into any Unity project without coupling the codebase.<br>
-> **Achievements:** plug-in achievements system for Unity games.<br>
-> Designed, documented and published end to end — both have paying customers.
+> **Achievement System:** simple, progress/tier, composite and hidden achievements driven by ScriptableObjects, with a ready-made popup and platform sync.<br>
+> **Telemetry System:** privacy-aware analytics with REST, Supabase and Firebase backends, GDPR consent management and an offline queue.<br>
+> **Bug Reporter System:** players report bugs in-game with one key; reports land in Discord, Trello, Jira, Telegram or e-mail with screenshot, logs, device info and an optional replay GIF. Coming soon.<br>
+> Designed, documented and published end to end — Achievement and Telemetry have paying customers.
 
 ![Unity](https://img.shields.io/badge/Unity-0d1117?style=flat-square&logo=unity&logoColor=97c459)
 ![C#](https://img.shields.io/badge/C%23-0d1117?style=flat-square&logo=csharp&logoColor=97c459)
@@ -139,9 +140,9 @@ Developer who builds tools that solve real problems — and then ships them. I a
 ![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=flat-square&logo=supabase&logoColor=97c459)
 ![Firebase](https://img.shields.io/badge/Firebase-0d1117?style=flat-square&logo=firebase&logoColor=97c459)
 
-**Highlights:** REST · Supabase · Firebase backends · GDPR consent · Offline queue (RAM + disk) · 63 NUnit tests · Assembly definitions
+**Highlights:** One-line API through a static locator · Optional Zenject installers, auto-detected · No third-party dependencies · Offline queues with retries · NUnit test suites · Assembly definitions · PDF manuals
 
-**Links:** [TelemetrySystem](https://assetstore.unity.com/packages/tools/utilities/telemetry-system-zorcedev-371662) · [Publisher page](https://assetstore.unity.com/publishers/142258)
+**Links:** [Showcase repo](https://github.com/CesarTraver/zorcedev-unity-tools) · [Achievement System](https://assetstore.unity.com/packages/tools/game-toolkits/achievement-system-zorcedev-396154) · [Telemetry System](https://assetstore.unity.com/packages/tools/utilities/telemetry-system-zorcedev-371662) · [Publisher page](https://assetstore.unity.com/publishers/142258)
 
 </details>
 
